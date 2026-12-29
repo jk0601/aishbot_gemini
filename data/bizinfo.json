@@ -1,6 +1,11 @@
 {
-  "last_updated": "2026-12-29 03:33:57",
+  "last_updated": "2026-12-29 14:19:48",
   "items": [
+    {
+      "title": "[경기] 부천시 2027년 SXSW Expo(South by Southwest Expo 2027) 참가기업 추가 모집 공고",
+      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128571",
+      "period": "2026-12-28 ~ 2027-01-04"
+    },
     {
       "title": "[서울ㆍ경기ㆍ인천] 2027년 맞춤형 매력 일자리사업 협약기업 모집 공고",
       "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128562",
@@ -45,11 +50,6 @@
       "title": "[서울] 노원구 청년가게 2호점 및 16호점 카페 청년창업자 모집 재공고",
       "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128490",
       "period": "2026-12-16 ~ 2026-12-30"
-    },
-    {
-      "title": "[서울] 2027년 1차 서울어워드 우수제품 모집 공고",
-      "link": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=6110000%2C6410000&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128472",
-      "period": "2026-12-21 ~ 2027-01-15"
     }
   ]
 }
